@@ -7,7 +7,6 @@
     ".jscsrc": "json",
     ".jshintrc": "json",
     "composer.lock": "json",
-    ".jsbeautifyrc": "json",
     ".esformatter": "json",
     "cdp.pid": "json",
     ".whitesource": "json",
@@ -1144,9 +1143,12 @@
     ".prettierignore": "prettier",
     ".renovaterc": "renovate",
     ".renovaterc.json": "renovate",
+    ".renovaterc.json5": "renovate",
+    ".renovaterc.jsonc": "renovate",
     "renovate-config.json": "renovate",
     "renovate.json": "renovate",
     "renovate.json5": "renovate",
+    "renovate.jsonc": "renovate",
     "apollo.config.js": "apollo",
     "nodemon.json": "nodemon",
     "nodemon-debug.json": "nodemon",
@@ -2086,6 +2088,7 @@
     "citation.cff": "citation",
     "xmake.lua": "xmake",
     "xmake": "xmake",
+    "cloudflare.config.ts": "cloudflare",
     "wrangler.toml": "wrangler",
     "wrangler.json": "wrangler",
     "wrangler.jsonc": "wrangler",
@@ -2156,5 +2159,7 @@
     ".easignore": "expo",
     "agents.md": "agent",
     "zizmor.yml": "zizmor",
-    "zizmor.yaml": "zizmor"
+    "zizmor.yaml": "zizmor",
+    ".jsbeautifyrc": "js-beautify",
+    "jsbeautifyrc": "js-beautify"
 }
